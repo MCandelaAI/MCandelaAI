@@ -37,7 +37,6 @@
 ### Visualization
 [![Matplotlib](https://img.shields.io/badge/Matplotlib-blue?style=for-the-badge)](https://matplotlib.org/)
 [![Seaborn](https://img.shields.io/badge/Seaborn-lightblue?style=for-the-badge)](https://seaborn.pydata.org/)
-[![Power BI](https://img.shields.io/badge/PowerBI-yellow?style=for-the-badge&logo=powerbi)](https://powerbi.microsoft.com/)
 
 ### Databases
 [![MySQL](https://img.shields.io/badge/MySQL-blue?style=for-the-badge&logo=mysql)](https://www.mysql.com/)
