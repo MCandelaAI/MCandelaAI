@@ -1,6 +1,6 @@
 # Hi, I'm Manuel
 
-### Computer Science student focused on **Machine Learning, Deep Learning, and Data Science**
+### Computer Scientist focused on **Machine Learning, Deep Learning, and Data Science**
 
 ---
 
