@@ -53,7 +53,7 @@
 - Focused on **Deep Learning** and **Predictive Modeling**
 - Strong emphasis on **clean, reproducible code**
 - Experience building **end-to-end ML pipelines**
-- Working with **PyTorch, Scikit-learn, SQL, Power BI**
+- Working with **PyTorch, Scikit-learn, SQL**
 - Researching **efficient models for early detection of rare machine failures** under a compute budget
 - Exploring **online / incremental learning** (River) and **efficient inference** (ONNX) for real sensor data
 - Building **AI-agent-driven research workflows** (LLM agents + MCP tools) for reproducible experiments
